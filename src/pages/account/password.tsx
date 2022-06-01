@@ -4,7 +4,7 @@ import AccountPassword from 'features/Account/Password/Password';
 import Layout from 'layouts/Default';
 import type { NextPage } from 'next';
 
-const AccountPage: NextPage = () => {
+const AccountPasswordPage: NextPage = () => {
   return (
     <Layout title="Account">
       <div className="bg-gray-100 flex flex-col grow">
@@ -18,4 +18,4 @@ const AccountPage: NextPage = () => {
   );
 };
 
-export default AccountPage;
+export default AccountPasswordPage;
