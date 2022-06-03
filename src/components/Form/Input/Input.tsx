@@ -57,7 +57,7 @@ export const FormInput = ({
         </p>
       )}
       {error && (
-        <p className="mt-2 text-sm text-red-600" id={`${id}-error`}>
+        <p className="mt-1 text-sm text-red-600" id={`${id}-error`}>
           {error.message}
         </p>
       )}
